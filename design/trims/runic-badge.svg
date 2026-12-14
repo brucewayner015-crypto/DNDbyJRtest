@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="138" viewBox="0 0 120 138" preserveAspectRatio="none" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="gold" x2=".55" y2="1">
+      <stop stop-color="#397577"/><stop offset=".2" stop-color="#bffaf8"/><stop offset=".38" stop-color="#397577"/>
+      <stop offset=".63" stop-color="#f8ffff"/><stop offset=".8" stop-color="#bffaf8"/><stop offset="1" stop-color="#397577"/>
+    </linearGradient>
+  </defs>
+  <path d="M20 5H100L116 20V45L112 50V90L116 95V116L100 132H20L4 116V95L8 90V50L4 45V20Z" stroke="#201829" stroke-width="5"/><path d="M20 5H100L116 20V45L112 50V90L116 95V116L100 132H20L4 116V95L8 90V50L4 45V20Z" stroke="#90e9df" stroke-width="2.4"/>
+  <path d="M20 5H100L116 20V45L112 50V90L116 95V116L100 132H20L4 116V95L8 90V50L4 45V20Z" stroke="#90e9df" stroke-width="1" opacity=".8" transform="translate(5 5.5) scale(.917)"/>
+  <path d="M60 2 72 9 60 16 48 9ZM9 26 17 18V28L9 35ZM111 26 103 18V28L111 35Z" fill="url(#gold)" stroke="#397577" stroke-width="1"/>
+</svg>

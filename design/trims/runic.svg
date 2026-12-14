@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" preserveAspectRatio="none" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="iron" x2=".35" y2="1"><stop stop-color="#a7b9b8"/><stop offset=".28" stop-color="#465b64"/><stop offset=".6" stop-color="#16272d"/><stop offset=".9" stop-color="#557684"/></linearGradient>
+    <g id="c">
+      <path d="M65 6H39L33 2H21L2 21V33L6 39V65H14V47L18 41V30L30 18H41L47 14H65" fill="url(#iron)" stroke="#101c29" stroke-width="1.5"/>
+      <path d="M65 9H47L34 11M11 34 9 47V65" stroke="#82eade" stroke-width="1.8"/>
+      <path d="M3 26 26 3 31 11 11 31Z" fill="#091e29" stroke="#79a2ab"/>
+      <path d="M12 23 22 13M13 16 22 21 19 12M26 14V8M8 26H14M31 7 36 11 31 15M7 31 11 36 15 31" stroke="#a6fff5" stroke-width="2"/>
+    </g>
+  </defs>
+  <use xlink:href="#c"/>
+  <use xlink:href="#c" transform="translate(128) scale(-1 1)"/>
+  <use xlink:href="#c" transform="translate(0 128) scale(1 -1)"/>
+  <use xlink:href="#c" transform="translate(128 128) scale(-1)"/>
+</svg>

@@ -5,7 +5,7 @@
    - Pages: network first; if the network is slow or down, the saved copy opens at once.
    - Other files: the saved copy at once, refreshed in the background.
    - Only this app's caches are ever deleted (the old app lives on the same address). */
-const VERSION = 'summit-2.1';
+const VERSION = 'summit-3.0';
 // Each GitHub Pages project has a separate cache even when the host is shared.
 const PREFIX = 'dndbyjr:' + encodeURIComponent(self.registration.scope) + ':';
 const CACHE = PREFIX + VERSION;
@@ -36,12 +36,12 @@ const ASSETS = [
   "./design/fonts/manrope-cyrillic.woff2",
   "./design/fonts/manrope-latin.woff2",
   "./design/master.css?v=2",
-  "./design/sheet.css?v=2",
+  "./design/sheet.css?v=3",
   "./design/stars.svg",
   "./design/valley.webp",
   "./design/moon.webp",
   "./design/sky.js",
-  "./design/frames.css",
+  "./design/frames.css?v=3",
   "./design/frames/crest.svg",
   "./design/frames/garnet.svg",
   "./design/frames/inlay.svg",
@@ -50,7 +50,33 @@ const ASSETS = [
   "./design/frames/ribbon.svg",
   "./design/frames/shield-mask.svg",
   "./design/frames/shield.svg",
-  "./design/frames/vellum.svg"
+  "./design/frames/vellum.svg",
+  "./design/atlas.css",
+  "./design/looks.js",
+  "./design/realms-a.webp",
+  "./design/realms-b.webp",
+  "./design/trims/classic.svg",
+  "./design/trims/crystal-badge.svg",
+  "./design/trims/crystal-crest.svg",
+  "./design/trims/crystal.svg",
+  "./design/trims/gothic-badge.svg",
+  "./design/trims/gothic-crest.svg",
+  "./design/trims/gothic.svg",
+  "./design/trims/minimal-badge.svg",
+  "./design/trims/minimal-crest.svg",
+  "./design/trims/minimal.svg",
+  "./design/trims/ornate-badge.svg",
+  "./design/trims/ornate-crest.svg",
+  "./design/trims/ornate.svg",
+  "./design/trims/royal_seal-badge.svg",
+  "./design/trims/royal_seal-crest.svg",
+  "./design/trims/royal_seal.svg",
+  "./design/trims/runic-badge.svg",
+  "./design/trims/runic-crest.svg",
+  "./design/trims/runic.svg",
+  "./design/trims/scroll-badge.svg",
+  "./design/trims/scroll-crest.svg",
+  "./design/trims/scroll.svg"
 ];
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 const SCOPE = new URL('./', self.location.href).pathname;

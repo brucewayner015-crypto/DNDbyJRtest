@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" preserveAspectRatio="none" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="gold" x2=".55" y2="1">
+      <stop stop-color="#986033"/><stop offset=".2" stop-color="#ffe2a0"/><stop offset=".38" stop-color="#d89c42"/>
+      <stop offset=".63" stop-color="#ffffc3"/><stop offset=".8" stop-color="#c78737"/><stop offset="1" stop-color="#744025"/>
+    </linearGradient>
+    <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#482219"/><stop offset=".2" stop-color="#d79855"/><stop offset=".45" stop-color="#8c4f26"/><stop offset="1" stop-color="#3d231b"/></linearGradient>
+    <g id="c">
+      <path d="M10 65V11" stroke="#a9773f" stroke-width="4"/>
+      <path d="M13 65V19" stroke="#f1c679" stroke-width="1.8"/>
+      <path d="M66 2H10V19H66" fill="url(#wood)" stroke="#4d2819" stroke-width="1.6"/>
+      <path d="M66 5H31M66 15H31" stroke="#cf9253" stroke-width="1.3"/>
+      <path d="M19 1H29V20H19ZM10 3V18L2 14V7Z" fill="url(#gold)" stroke="#6b422d" stroke-width="1.5"/>
+      <rect x="11" y="1" width="6" height="19" rx="3" fill="url(#wood)" stroke="#603921"/>
+      <path d="M21 5H27V15H21Z" fill="#884329"/>
+      <path d="M24 7 26 10 24 13 22 10Z" fill="#fff2b1"/>
+    </g>
+  </defs>
+  <use xlink:href="#c"/>
+  <use xlink:href="#c" transform="translate(128) scale(-1 1)"/>
+  <use xlink:href="#c" transform="translate(0 128) scale(1 -1)"/>
+  <use xlink:href="#c" transform="translate(128 128) scale(-1)"/>
+</svg>

@@ -441,138 +441,6 @@
   --frame-corner-size:34px;
 }
 
-/* ---------- GOTHIC (carved wood treasure-map frame) ---------- */
-[data-style="gothic"]{
-  --radius-s:2px; --radius-m:3px; --radius-l:3px;
-  --card-border-w:5px;
-  --card-border-style:solid;
-  --btn-radius-round:6px;
-  --frame-corner-size:38px;
-}
-[data-style="gothic"] .card{
-  border-color:#2a1a0e;
-  background:
-    linear-gradient(180deg, var(--parchment), var(--parchment-2));
-  box-shadow:0 8px 18px rgba(0,0,0,0.45), inset 0 0 0 2px rgba(255,255,255,0.18), inset 0 0 24px rgba(0,0,0,0.12), 0 0 0 2px #1f120a;
-  padding:22px 18px 20px;
-}
-[data-style="gothic"] .card::before{display:none;}
-[data-style="gothic"] .card::after{
-  content:'';
-  position:absolute; inset:0;
-  pointer-events:none;
-  background-repeat:no-repeat;
-  background-size:var(--frame-corner-size) var(--frame-corner-size);
-  background-image:
-    url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2NCcgaGVpZ2h0PSc2NCcgdmlld0JveD0nMCAwIDY0IDY0Jz4KPGcgdHJhbnNmb3JtPSdyb3RhdGUoMCAzMiAzMiknPgo8cGF0aCBkPSdNMCAwIEg2NCBWMTYgSDE2IFY2NCBIMCBaJyBmaWxsPScjM2QyNDEzJy8+CjxwYXRoIGQ9J000IDQgSDYwIFYxMiBIMTIgVjYwIEg0IFonIGZpbGw9JyM1YzNhMjAnLz4KPHBhdGggZD0nTTAgMCBINjQgVjQgSDQgVjY0IEgwIFonIGZpbGw9JyMxZjEyMGEnLz4KPGNpcmNsZSBjeD0nMjInIGN5PScyMicgcj0nNC41JyBmaWxsPScjY2FhMjVhJy8+CjxjaXJjbGUgY3g9JzIyJyBjeT0nMjInIHI9JzInIGZpbGw9JyMzZDI0MTMnLz4KPC9nPgo8L3N2Zz4="),
-    url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2NCcgaGVpZ2h0PSc2NCcgdmlld0JveD0nMCAwIDY0IDY0Jz4KPGcgdHJhbnNmb3JtPSdyb3RhdGUoOTAgMzIgMzIpJz4KPHBhdGggZD0nTTAgMCBINjQgVjE2IEgxNiBWNjQgSDAgWicgZmlsbD0nIzNkMjQxMycvPgo8cGF0aCBkPSdNNCA0IEg2MCBWMTIgSDEyIFY2MCBINCBaJyBmaWxsPScjNWMzYTIwJy8+CjxwYXRoIGQ9J00wIDAgSDY0IFY0IEg0IFY2NCBIMCBaJyBmaWxsPScjMWYxMjBhJy8+CjxjaXJjbGUgY3g9JzIyJyBjeT0nMjInIHI9JzQuNScgZmlsbD0nI2NhYTI1YScvPgo8Y2lyY2xlIGN4PScyMicgY3k9JzIyJyByPScyJyBmaWxsPScjM2QyNDEzJy8+CjwvZz4KPC9zdmc+"),
-    url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2NCcgaGVpZ2h0PSc2NCcgdmlld0JveD0nMCAwIDY0IDY0Jz4KPGcgdHJhbnNmb3JtPSdyb3RhdGUoMTgwIDMyIDMyKSc+CjxwYXRoIGQ9J00wIDAgSDY0IFYxNiBIMTYgVjY0IEgwIFonIGZpbGw9JyMzZDI0MTMnLz4KPHBhdGggZD0nTTQgNCBINjAgVjEyIEgxMiBWNjAgSDQgWicgZmlsbD0nIzVjM2EyMCcvPgo8cGF0aCBkPSdNMCAwIEg2NCBWNCBINCBWNjQgSDAgWicgZmlsbD0nIzFmMTIwYScvPgo8Y2lyY2xlIGN4PScyMicgY3k9JzIyJyByPSc0LjUnIGZpbGw9JyNjYWEyNWEnLz4KPGNpcmNsZSBjeD0nMjInIGN5PScyMicgcj0nMicgZmlsbD0nIzNkMjQxMycvPgo8L2c+Cjwvc3ZnPg=="),
-    url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2NCcgaGVpZ2h0PSc2NCcgdmlld0JveD0nMCAwIDY0IDY0Jz4KPGcgdHJhbnNmb3JtPSdyb3RhdGUoMjcwIDMyIDMyKSc+CjxwYXRoIGQ9J00wIDAgSDY0IFYxNiBIMTYgVjY0IEgwIFonIGZpbGw9JyMzZDI0MTMnLz4KPHBhdGggZD0nTTQgNCBINjAgVjEyIEgxMiBWNjAgSDQgWicgZmlsbD0nIzVjM2EyMCcvPgo8cGF0aCBkPSdNMCAwIEg2NCBWNCBINCBWNjQgSDAgWicgZmlsbD0nIzFmMTIwYScvPgo8Y2lyY2xlIGN4PScyMicgY3k9JzIyJyByPSc0LjUnIGZpbGw9JyNjYWEyNWEnLz4KPGNpcmNsZSBjeD0nMjInIGN5PScyMicgcj0nMicgZmlsbD0nIzNkMjQxMycvPgo8L2c+Cjwvc3ZnPg==");
-  background-position: top left, top right, bottom right, bottom left;
-}
-[data-style="gothic"] .card h2{border-bottom-width:3px; border-bottom-style:double;}
-[data-style="gothic"] .medallion{border-radius:4px; border-width:3px;}
-[data-style="gothic"] .add-btn, [data-style="gothic"] .util-btn, [data-style="gothic"] .update-btn{
-  border-radius:3px; border-width:2px; letter-spacing:1.5px;
-}
-[data-style="gothic"] .spine{border-bottom-width:5px; border-bottom-color:#2a1a0e;}
-[data-style="gothic"] .tabbar{border-top-width:5px; border-top-color:#2a1a0e; position:relative;}
-[data-style="gothic"] .tabbar::before{
-  content:'';
-  position:absolute; top:-5px; left:0; right:0; height:20px;
-  pointer-events:none;
-  background-repeat:no-repeat;
-  background-size:26px 26px;
-  background-image:
-    url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2NCcgaGVpZ2h0PSc2NCcgdmlld0JveD0nMCAwIDY0IDY0Jz4KPGcgdHJhbnNmb3JtPSdyb3RhdGUoMCAzMiAzMiknPgo8cGF0aCBkPSdNMCAwIEg2NCBWMTYgSDE2IFY2NCBIMCBaJyBmaWxsPScjM2QyNDEzJy8+CjxwYXRoIGQ9J000IDQgSDYwIFYxMiBIMTIgVjYwIEg0IFonIGZpbGw9JyM1YzNhMjAnLz4KPHBhdGggZD0nTTAgMCBINjQgVjQgSDQgVjY0IEgwIFonIGZpbGw9JyMxZjEyMGEnLz4KPGNpcmNsZSBjeD0nMjInIGN5PScyMicgcj0nNC41JyBmaWxsPScjY2FhMjVhJy8+CjxjaXJjbGUgY3g9JzIyJyBjeT0nMjInIHI9JzInIGZpbGw9JyMzZDI0MTMnLz4KPC9nPgo8L3N2Zz4="),
-    url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2NCcgaGVpZ2h0PSc2NCcgdmlld0JveD0nMCAwIDY0IDY0Jz4KPGcgdHJhbnNmb3JtPSdyb3RhdGUoOTAgMzIgMzIpJz4KPHBhdGggZD0nTTAgMCBINjQgVjE2IEgxNiBWNjQgSDAgWicgZmlsbD0nIzNkMjQxMycvPgo8cGF0aCBkPSdNNCA0IEg2MCBWMTIgSDEyIFY2MCBINCBaJyBmaWxsPScjNWMzYTIwJy8+CjxwYXRoIGQ9J00wIDAgSDY0IFY0IEg0IFY2NCBIMCBaJyBmaWxsPScjMWYxMjBhJy8+CjxjaXJjbGUgY3g9JzIyJyBjeT0nMjInIHI9JzQuNScgZmlsbD0nI2NhYTI1YScvPgo8Y2lyY2xlIGN4PScyMicgY3k9JzIyJyByPScyJyBmaWxsPScjM2QyNDEzJy8+CjwvZz4KPC9zdmc+");
-  background-position: top left, top right;
-}
-
-/* ---------- ORNATE (palace damask silk) ---------- */
-[data-style="ornate"]{
-  --radius-s:14px; --radius-m:24px; --radius-l:32px;
-  --card-border-w:2px;
-  --card-border-style:solid;
-  --btn-radius-round:50%;
-}
-[data-style="ornate"] .card{
-  background:
-    url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc4MCcgaGVpZ2h0PSc4MCcgdmlld0JveD0nMCAwIDgwIDgwJz4KPGcgZmlsbD0nI2I5OTAzZicgZmlsbC1vcGFjaXR5PScwLjE2Jz4KPHBhdGggZD0nTTQwIDYgQzQ4IDE4IDYwIDIyIDQwIDQwIEMyMCAyMiAzMiAxOCA0MCA2IFonLz4KPHBhdGggZD0nTTQwIDc0IEM0OCA2MiA2MCA1OCA0MCA0MCBDMjAgNTggMzIgNjIgNDAgNzQgWicvPgo8cGF0aCBkPSdNNiA0MCBDMTggMzIgMjIgMjAgNDAgNDAgQzIyIDYwIDE4IDQ4IDYgNDAgWicvPgo8cGF0aCBkPSdNNzQgNDAgQzYyIDMyIDU4IDIwIDQwIDQwIEM1OCA2MCA2MiA0OCA3NCA0MCBaJy8+CjxjaXJjbGUgY3g9JzQwJyBjeT0nNDAnIHI9JzUnLz4KPC9nPgo8L3N2Zz4="),
-    linear-gradient(180deg, var(--parchment), var(--parchment-2) 480px);
-  background-size:80px 80px, 100% 100%;
-  background-position:top left, top center;
-  background-repeat:repeat, no-repeat;
-  box-shadow:0 8px 18px rgba(0,0,0,0.35), inset 0 0 30px rgba(255,255,255,0.15), 0 0 0 3px var(--gold), 0 0 0 6px var(--parchment), 0 0 0 8px var(--gold);
-}
-[data-style="ornate"] .card::before{
-  inset:8px;
-  border-width:1px;
-  border-style:double;
-  border-width:3px;
-}
-[data-style="ornate"] .card::after{
-  content:'❦';
-  position:absolute;
-  top:-13px; left:50%;
-  transform:translateX(-50%);
-  color:var(--gold);
-  font-size:16px;
-  background:var(--leather-2);
-  width:26px; height:26px;
-  display:flex; align-items:center; justify-content:center;
-  border-radius:50%;
-  border:2px solid var(--gold);
-}
-[data-style="ornate"] .add-btn, [data-style="ornate"] .util-btn,
-[data-style="ornate"] .modal-btn, [data-style="ornate"] .sec-btn,
-[data-style="ornate"] .update-btn{border-radius:999px;}
-[data-style="ornate"] .tabbar{
-  background-image:
-    url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc4MCcgaGVpZ2h0PSc4MCcgdmlld0JveD0nMCAwIDgwIDgwJz4KPGcgZmlsbD0nI2I5OTAzZicgZmlsbC1vcGFjaXR5PScwLjE2Jz4KPHBhdGggZD0nTTQwIDYgQzQ4IDE4IDYwIDIyIDQwIDQwIEMyMCAyMiAzMiAxOCA0MCA2IFonLz4KPHBhdGggZD0nTTQwIDc0IEM0OCA2MiA2MCA1OCA0MCA0MCBDMjAgNTggMzIgNjIgNDAgNzQgWicvPgo8cGF0aCBkPSdNNiA0MCBDMTggMzIgMjIgMjAgNDAgNDAgQzIyIDYwIDE4IDQ4IDYgNDAgWicvPgo8cGF0aCBkPSdNNzQgNDAgQzYyIDMyIDU4IDIwIDQwIDQwIEM1OCA2MCA2MiA0OCA3NCA0MCBaJy8+CjxjaXJjbGUgY3g9JzQwJyBjeT0nNDAnIHI9JzUnLz4KPC9nPgo8L3N2Zz4="),
-    linear-gradient(0deg,#0f0b08,#241a14);
-  background-size:80px 80px, 100% 100%;
-}
-[data-style="ornate"] .spine{
-  background-image:
-    url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc4MCcgaGVpZ2h0PSc4MCcgdmlld0JveD0nMCAwIDgwIDgwJz4KPGcgZmlsbD0nI2I5OTAzZicgZmlsbC1vcGFjaXR5PScwLjE2Jz4KPHBhdGggZD0nTTQwIDYgQzQ4IDE4IDYwIDIyIDQwIDQwIEMyMCAyMiAzMiAxOCA0MCA2IFonLz4KPHBhdGggZD0nTTQwIDc0IEM0OCA2MiA2MCA1OCA0MCA0MCBDMjAgNTggMzIgNjIgNDAgNzQgWicvPgo8cGF0aCBkPSdNNiA0MCBDMTggMzIgMjIgMjAgNDAgNDAgQzIyIDYwIDE4IDQ4IDYgNDAgWicvPgo8cGF0aCBkPSdNNzQgNDAgQzYyIDMyIDU4IDIwIDQwIDQwIEM1OCA2MCA2MiA0OCA3NCA0MCBaJy8+CjxjaXJjbGUgY3g9JzQwJyBjeT0nNDAnIHI9JzUnLz4KPC9nPgo8L3N2Zz4="),
-    linear-gradient(180deg,#2a1e14,#1c130d);
-  background-size:80px 80px, 100% 100%;
-}
-
-/* ---------- MINIMAL (weathered manuscript, torn deckle edge) ---------- */
-[data-style="minimal"]{
-  --radius-s:2px; --radius-m:2px; --radius-l:2px;
-  --card-border-w:0px;
-  --card-border-style:none;
-  --btn-radius-round:3px;
-}
-[data-style="minimal"] .card{
-  border:none;
-  clip-path:polygon(0.5% 3%, 9% 0%, 24% 1.5%, 41% 0%, 58% 1%, 76% 0%, 91% 1.5%, 99.5% 3%,
-                     100% 22%, 98.7% 40%, 100% 58%, 99% 76%, 100% 92%,
-                     93% 99%, 78% 100%, 60% 98.5%, 42% 100%, 25% 99%, 10% 100%, 1% 97%,
-                     0% 80%, 1.3% 61%, 0% 43%, 1% 25%, 0% 12%);
-  box-shadow:0 6px 14px rgba(0,0,0,0.4);
-  background:
-    radial-gradient(ellipse 60px 40px at 12% 18%, rgba(120,90,50,0.22), transparent 70%),
-    radial-gradient(ellipse 80px 50px at 85% 30%, rgba(110,80,45,0.18), transparent 70%),
-    radial-gradient(ellipse 70px 90px at 25% 85%, rgba(120,90,50,0.2), transparent 70%),
-    radial-gradient(ellipse 50px 50px at 70% 92%, rgba(100,75,40,0.16), transparent 70%),
-    radial-gradient(ellipse 90px 60px at 95% 75%, rgba(110,80,45,0.14), transparent 70%),
-    linear-gradient(180deg, var(--parchment), var(--parchment-2));
-}
-[data-style="minimal"] .card::before{display:none;}
-[data-style="minimal"] .card h2{border-bottom-style:dashed; border-bottom-width:1px;}
-[data-style="minimal"] .card h2::after{display:none;}
-[data-style="minimal"] .medallion{box-shadow:none; border-radius:2px; border-style:dashed;}
-[data-style="minimal"] .add-btn, [data-style="minimal"] .util-btn, [data-style="minimal"] .update-btn{
-  box-shadow:none; border-radius:2px; border:1px dashed var(--gold);
-}
-[data-style="minimal"] .gear-btn, [data-style="minimal"] .h2-edit-btn, [data-style="minimal"] .scale-btn{box-shadow:none;}
-[data-style="minimal"] .tabbar, [data-style="minimal"] .spine{box-shadow:none;}
-[data-style="minimal"] .medallion .m-mod{font-family:var(--font-mono);}
-
 .gear-btn, .h2-edit-btn, .scale-btn{border-radius:var(--btn-radius-round);}
 
 /* icon glyphs — swapped per ornament style */
@@ -619,169 +487,6 @@
 [data-iconset="cosmic"] .ico[data-icon="inventory"]::before{content:"🪐";}
 [data-iconset="cosmic"] .ico[data-icon="spells"]::before{content:"🌌";}
 [data-iconset="cosmic"] .ico[data-icon="traits"]::before{content:"🔭";}
-
-/* ---------- RUNIC (rune-warded chamfered plates) ---------- */
-[data-style="runic"]{
-  --radius-s:0px; --radius-m:0px; --radius-l:0px;
-  --card-border-w:2px;
-  --card-border-style:dashed;
-  --btn-radius-round:12%;
-}
-[data-style="runic"] .card{
-  clip-path:polygon(10px 0, calc(100% - 10px) 0, 100% 10px, 100% calc(100% - 10px), calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px), 0 10px);
-  border-color:var(--gold-bright);
-  box-shadow:0 8px 18px rgba(0,0,0,0.4), inset 0 0 0 1px var(--gold), 0 0 14px rgba(224,181,99,0.25);
-}
-[data-style="runic"] .card::before{
-  inset:4px;
-  border-style:dashed;
-  border-color:var(--gold);
-  clip-path:polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
-}
-[data-style="runic"] .card h2{letter-spacing:2px;}
-[data-style="runic"] .medallion{clip-path:polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%, 0 8px); border-radius:0;}
-[data-style="runic"] .add-btn, [data-style="runic"] .util-btn, [data-style="runic"] .update-btn{
-  clip-path:polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%, 0 8px);
-  border-radius:0; border-width:2px; border-style:dashed;
-}
-[data-style="runic"] .gear-btn, [data-style="runic"] .h2-edit-btn, [data-style="runic"] .scale-btn{
-  clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%);
-  border-radius:0;
-}
-[data-style="runic"] .spine, [data-style="runic"] .tabbar{
-  border-color:var(--gold-bright);
-  box-shadow:0 6px 14px rgba(0,0,0,0.4), inset 0 0 14px rgba(224,181,99,0.12);
-}
-[data-style="runic"] .tab-indicator{
-  border-style:dashed;
-  border-color:var(--gold-bright);
-  border-radius:2px;
-}
-[data-style="runic"] .quick-item{border-style:dashed;}
-
-/* ---------- ROYAL SEAL (wax-stamped royal decree) ---------- */
-[data-style="royal_seal"]{
-  --radius-s:6px; --radius-m:10px; --radius-l:6px;
-  --card-border-w:3px;
-  --card-border-style:double;
-  --btn-radius-round:50%;
-}
-[data-style="royal_seal"] .card{
-  border-color:var(--gold);
-  box-shadow:0 8px 18px rgba(0,0,0,0.4), inset 0 0 0 1px rgba(255,255,255,0.2), 0 0 0 5px var(--parchment), 0 0 0 6px var(--gold);
-  padding-top:18px;
-}
-[data-style="royal_seal"] .card::before{display:none;}
-[data-style="royal_seal"] .card::after{
-  content:'';
-  position:absolute;
-  top:-16px; right:16px;
-  width:34px; height:34px;
-  background-repeat:no-repeat;
-  background-size:34px 34px;
-  background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2MCcgaGVpZ2h0PSc2MCcgdmlld0JveD0nMCAwIDYwIDYwJz4KPGNpcmNsZSBjeD0nMzAnIGN5PSczMCcgcj0nMjYnIGZpbGw9JyM3YTBmMjInLz4KPGNpcmNsZSBjeD0nMzAnIGN5PSczMCcgcj0nMjYnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzNmMDgxMCcgc3Ryb2tlLXdpZHRoPScyLjUnLz4KPGNpcmNsZSBjeD0nMzAnIGN5PSczMCcgcj0nMTknIGZpbGw9J25vbmUnIHN0cm9rZT0nI2E4MWMzNCcgc3Ryb2tlLXdpZHRoPScxLjUnIHN0cm9rZS1kYXNoYXJyYXk9JzIuNSAyLjUnLz4KPHBhdGggZD0nTTMwIDE1IEwzNC41IDI2IEw0NiAyNiBMMzcgMzMgTDQwLjUgNDQgTDMwIDM3IEwxOS41IDQ0IEwyMyAzMyBMMTQgMjYgTDI1LjUgMjYgWicgZmlsbD0nI2Q0YjU2MycvPgo8L3N2Zz4=");
-  filter:drop-shadow(0 3px 3px rgba(0,0,0,0.4));
-}
-[data-style="royal_seal"] .card h2{border-bottom-width:3px; border-bottom-style:double;}
-[data-style="royal_seal"] .add-btn, [data-style="royal_seal"] .util-btn, [data-style="royal_seal"] .update-btn{
-  border-radius:999px; border-width:2px; border-style:double;
-}
-[data-style="royal_seal"] .medallion{
-  border-radius:50%;
-  border-width:3px;
-  border-style:double;
-  box-shadow:0 4px 8px rgba(0,0,0,0.3), inset 0 2px 3px rgba(255,255,255,0.6), inset 0 -3px 6px rgba(91,74,48,0.35), 0 0 0 3px var(--parchment), 0 0 0 4px var(--wax);
-}
-[data-style="royal_seal"] .spine, [data-style="royal_seal"] .tabbar{
-  border-color:var(--wax);
-  box-shadow:0 6px 14px rgba(0,0,0,0.45), inset 0 0 0 1px var(--gold);
-}
-[data-style="royal_seal"] .gear-btn, [data-style="royal_seal"] .h2-edit-btn, [data-style="royal_seal"] .scale-btn{
-  border-width:2px; border-style:double;
-}
-[data-style="royal_seal"] .tab-indicator{border-color:var(--wax); background:rgba(124,15,34,0.16);}
-
-/* ---------- CRYSTAL (faceted gem-cut) ---------- */
-[data-style="crystal"]{
-  --radius-s:2px; --radius-m:2px; --radius-l:2px;
-  --card-border-w:1px;
-  --card-border-style:solid;
-  --btn-radius-round:0%;
-}
-[data-style="crystal"] .card{
-  clip-path:polygon(22px 0, calc(100% - 22px) 0, 100% 22px, 100% calc(100% - 22px), calc(100% - 22px) 100%, 22px 100%, 0 calc(100% - 22px), 0 22px);
-  box-shadow:0 8px 18px rgba(0,0,0,0.4), 0 0 0 1px var(--gold-bright), 0 0 22px rgba(224,181,99,0.35), inset 0 0 20px rgba(255,255,255,0.25);
-  background:
-    linear-gradient(135deg, rgba(255,255,255,0.25), transparent 40%),
-    linear-gradient(180deg, var(--parchment), var(--parchment-2) 480px);
-}
-[data-style="crystal"] .card::before{
-  inset:6px;
-  clip-path:polygon(16px 0, calc(100% - 16px) 0, 100% 16px, 100% calc(100% - 16px), calc(100% - 16px) 100%, 16px 100%, 0 calc(100% - 16px), 0 16px);
-  border-color:var(--gold-bright);
-}
-[data-style="crystal"] .medallion{clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); border-radius:0;}
-[data-style="crystal"] .add-btn, [data-style="crystal"] .util-btn, [data-style="crystal"] .update-btn{
-  clip-path:polygon(10px 0, calc(100% - 10px) 0, 100% 10px, 100% calc(100% - 10px), calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px), 0 10px);
-  border-radius:0;
-}
-[data-style="crystal"] .gear-btn, [data-style="crystal"] .h2-edit-btn, [data-style="crystal"] .scale-btn{
-  clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);
-  border-radius:0;
-}
-[data-style="crystal"] .spine, [data-style="crystal"] .tabbar{
-  box-shadow:0 6px 14px rgba(0,0,0,0.4), inset 0 0 0 1px var(--gold-bright), 0 0 16px rgba(224,181,99,0.25);
-}
-[data-style="crystal"] .quick-item{
-  clip-path:polygon(8px 0, calc(100% - 8px) 0, 100% 8px, 100% calc(100% - 8px), calc(100% - 8px) 100%, 8px 100%, 0 calc(100% - 8px), 0 8px);
-  border-radius:0;
-}
-[data-style="crystal"] .tab-indicator{border-color:var(--gold-bright); box-shadow:0 0 10px rgba(224,181,99,0.4);}
-
-/* ---------- SCROLL (unrolled parchment with wooden dowels) ---------- */
-[data-style="scroll"]{
-  --radius-s:2px; --radius-m:2px; --radius-l:2px;
-  --card-border-w:0px;
-  --card-border-style:none;
-  --btn-radius-round:8px;
-}
-[data-style="scroll"] .card{
-  border:none;
-  border-radius:3px;
-  margin-top:22px;
-  margin-bottom:26px;
-  padding-top:22px;
-  padding-bottom:22px;
-  background:
-    linear-gradient(180deg, var(--btn-wood-1) 0 9px, transparent 9px calc(100% - 9px), var(--btn-wood-1) calc(100% - 9px) 100%),
-    linear-gradient(180deg, var(--parchment), var(--parchment-2) 480px);
-  box-shadow:
-    0 6px 14px rgba(0,0,0,0.35),
-    0 -14px 0 -4px var(--btn-wood-2),
-    0 14px 0 -4px var(--btn-wood-2);
-}
-[data-style="scroll"] .card::before{display:none;}
-[data-style="scroll"] .card h2{border-bottom-style:solid;}
-[data-style="scroll"] .add-btn, [data-style="scroll"] .util-btn, [data-style="scroll"] .update-btn{border-radius:3px;}
-[data-style="scroll"] .medallion{
-  border-radius:50%;
-  border-width:3px;
-  border-color:var(--btn-wood-1);
-  box-shadow:0 4px 8px rgba(0,0,0,0.3), inset 0 2px 3px rgba(255,255,255,0.6), inset 0 -3px 6px rgba(91,74,48,0.35), 0 0 0 2px var(--parchment);
-}
-[data-style="scroll"] .gear-btn, [data-style="scroll"] .h2-edit-btn, [data-style="scroll"] .scale-btn{
-  border-radius:6px;
-}
-[data-style="scroll"] .spine{
-  border-bottom:6px solid var(--btn-wood-1);
-  box-shadow:0 6px 14px rgba(0,0,0,0.45), 0 3px 0 -1px var(--btn-wood-2);
-}
-[data-style="scroll"] .tabbar{
-  border-top:6px solid var(--btn-wood-1);
-  box-shadow:0 -6px 14px rgba(0,0,0,0.4), 0 -3px 0 -1px var(--btn-wood-2);
-}
-[data-style="scroll"] .tab-indicator{border-radius:6px;}
-
 
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
 html,body{margin:0;padding:0;height:100%;overflow:hidden;overscroll-behavior:none;}
@@ -4895,8 +4600,10 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
 <script src="design/sky.js"></script>
 <link rel="stylesheet" href="design/base.css?v=2">
 <link rel="stylesheet" href="design/entrance.css?v=2">
-<link rel="stylesheet" href="design/sheet.css?v=2">
-<link rel="stylesheet" href="design/frames.css">
+<link rel="stylesheet" href="design/sheet.css?v=3">
+<link rel="stylesheet" href="design/frames.css?v=3">
+<link rel="stylesheet" href="design/atlas.css">
+<script src="design/looks.js" defer></script>
 
 <script>
   /* The cloud library ships inside the app (vendor/): no third-party CDN that a VPN or a
@@ -5779,7 +5486,7 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
 
       <div class="settings-pane active" data-pane="theme">
         <p class="modal-text" style="margin-bottom:8px;" data-i18n="settings.themeTitle">Тема оформления</p>
-        <div class="sheet-sky" data-sky-control><span>Звёздный перевал</span></div>
+        <div class="sheet-sky" data-sky-control><span data-i18n="theme.summit">Звёздный перевал</span></div>
         <div class="theme-grid" id="themeGrid"></div>
 
         <div class="custom-theme-panel" id="customThemePanel">
@@ -11914,7 +11621,11 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
     uiSettings.customColors[key] = hex;
     if (uiSettings.theme === 'custom') applyCustomThemeVars();
     saveUiSettings();
-    renderThemeGrid();
+    var sample = document.querySelector('#themeGrid [data-art=custom]');
+    if (sample) {
+      var swatch = {leather:'base', parchment:'paper', gold:'metal'}[key];
+      if (swatch) sample.style.setProperty('--swatch-' + swatch, hex);
+    }
   }
 
   function randomHueColor(hue, s, l){
@@ -12116,6 +11827,8 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
 
   function applyTheme(){
     var themeId = uiSettings.theme || 'summit';
+    if (themeId !== 'custom' && !THEMES.some(function(th){ return th.id === themeId; })) themeId = 'summit';
+    document.documentElement.dataset.skin = themeId;
     if (themeId === 'custom'){
       document.documentElement.removeAttribute('data-theme');
       applyCustomThemeVars();
@@ -12142,48 +11855,52 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
     }, 320);
   }
 
+  // The actual scene and trim double as thumbnails. Switching never rebuilds
+  // the active picker, so touch scroll position and keyboard focus are kept.
+  function appearanceChoice(wrap, label, active, select){
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'theme-card' + (active ? ' selected' : '');
+    button.setAttribute('aria-pressed', String(active));
+    button.innerHTML = '<span class="look-sample" aria-hidden="true"></span><span class="theme-name"></span><span class="theme-check" aria-hidden="true">✓</span>';
+    button.children[1].textContent = label;
+    button.addEventListener('click', function(){
+      Array.from(wrap.children).forEach(function(other){
+        other.classList.toggle('selected', other === button);
+        other.setAttribute('aria-pressed', String(other === button));
+      });
+      pulseThemeTransition();
+      select();
+      saveUiSettings();
+    });
+    wrap.appendChild(button);
+    return button.firstElementChild;
+  }
+
   function renderThemeGrid(){
     var wrap = document.getElementById('themeGrid');
     if (!wrap) return;
     wrap.innerHTML = '';
-    var current = uiSettings.theme || 'summit';
+    var current = document.documentElement.dataset.skin || 'summit';
     THEMES.forEach(function(th){
-      var card = document.createElement('div');
-      card.className = 'theme-card' + (th.id === current ? ' selected' : '');
-      var swatchHtml = '<div class="theme-swatch">' + th.swatches.map(function(c){
-        return '<span style="background:'+c+';"></span>';
-      }).join('') + '</div>';
-      card.innerHTML = swatchHtml + '<span class="theme-name">'+t('theme.'+th.id)+'</span><div class="theme-check">✓</div>';
-      card.addEventListener('click', function(){
-        pulseThemeTransition();
+      var sample = appearanceChoice(wrap, t('theme.'+th.id), th.id === current, function(){
         uiSettings.theme = th.id;
         applyTheme();
-        saveUiSettings();
-        renderThemeGrid();
-        renderStyleGrid();
-        renderFontGrid();
         updateCustomThemePanelVisibility();
       });
-      wrap.appendChild(card);
+      sample.dataset.art = th.id;
     });
-
     var cc = uiSettings.customColors || defaultCustomColors();
-    var customCard = document.createElement('div');
-    customCard.className = 'theme-card' + (current === 'custom' ? ' selected' : '');
-    customCard.innerHTML =
-      '<div class="theme-swatch"><span style="background:'+cc.leather+';"></span><span style="background:'+cc.gold+';"></span><span style="background:'+cc.parchment+';"></span></div>' +
-      '<span class="theme-name">🎨 '+t('settings.themeTitle')+'</span><div class="theme-check">✓</div>';
-    customCard.addEventListener('click', function(){
-      pulseThemeTransition();
+    var custom = appearanceChoice(wrap, currentLang === 'en' ? 'My palette' : 'Своя палитра', current === 'custom', function(){
       uiSettings.theme = 'custom';
       applyTheme();
-      saveUiSettings();
-      renderThemeGrid();
-      renderStyleGrid();
-      renderFontGrid();
       updateCustomThemePanelVisibility();
+      refreshCustomThemeInputs();
     });
-    wrap.appendChild(customCard);
+    custom.dataset.art = 'custom';
+    custom.style.setProperty('--swatch-base', cc.leather);
+    custom.style.setProperty('--swatch-metal', cc.gold);
+    custom.style.setProperty('--swatch-paper', cc.parchment);
     updateCustomThemePanelVisibility();
   }
 
@@ -12396,6 +12113,8 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
     var styleId = uiSettings.style || 'classic';
     var shell = document.querySelector('.app-shell');
     if (!shell) return;
+    if (!STYLES.some(function(st){ return st.id === styleId; })) styleId = 'classic';
+    document.documentElement.dataset.trim = shell.dataset.trim = styleId;
     if (styleId === 'classic') shell.removeAttribute('data-style');
     else shell.setAttribute('data-style', styleId);
   }
@@ -12404,22 +12123,13 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
     var wrap = document.getElementById('styleGrid');
     if (!wrap) return;
     wrap.innerHTML = '';
-    var current = uiSettings.style || 'classic';
+    var current = document.documentElement.dataset.trim || 'classic';
     STYLES.forEach(function(s){
-      var card = document.createElement('div');
-      card.className = 'theme-card' + (s.id === current ? ' selected' : '');
-      var previewAttr = s.id === 'classic' ? '' : ' data-style="'+s.id+'"';
-      card.innerHTML =
-        '<div'+previewAttr+'><div class="style-preview card">'+s.icon+'</div></div>' +
-        '<span class="theme-name">'+t('style.'+s.id)+'</span><div class="theme-check">✓</div>';
-      card.addEventListener('click', function(){
-        pulseThemeTransition();
+      var sample = appearanceChoice(wrap, t('style.'+s.id), current === s.id, function(){
         uiSettings.style = s.id;
         applyStyle();
-        saveUiSettings();
-        renderStyleGrid();
       });
-      wrap.appendChild(card);
+      sample.dataset.trim = s.id;
     });
   }
 
@@ -23992,7 +23702,7 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
     });
     if (live && changed){
       Object.keys(next).forEach(function(k){ uiSettings[k] = next[k]; });
-      try{ applyTheme(); }catch(e){}
+      try{ applyTheme(); applyStyle(); applyBtnShape(); renderThemeGrid(); renderStyleGrid(); }catch(e){}
       try{ applyFontSet(); }catch(e){}
       try{ applyIconSet(); }catch(e){}
       try{ if (typeof applyAutoFlags === 'function') applyAutoFlags(); }catch(e){}

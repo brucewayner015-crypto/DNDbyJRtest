@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" preserveAspectRatio="none" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="gold" x2=".55" y2="1">
+      <stop stop-color="#986033"/><stop offset=".2" stop-color="#ffe2a0"/><stop offset=".38" stop-color="#d89c42"/>
+      <stop offset=".63" stop-color="#ffffc3"/><stop offset=".8" stop-color="#c78737"/><stop offset="1" stop-color="#744025"/>
+    </linearGradient>
+    <g id="spire">
+      <path d="M65 6H14V18H34L40 13H65Z" fill="#291a1a" stroke="#151117" stroke-width="1.7"/>
+      <path d="M64 8H34M65 11H39L34 16H21" stroke="#d88f4f" stroke-width="1.5"/>
+      <path d="M2 32C10 22 6 8 11 1Q15 6 16 15C24 10 39 12 50 3Q44 21 17 20L14 30Z" fill="#392023" stroke="#bc824c" stroke-width="1.65"/>
+      <path d="M19 18Q38 16 43 11M5 26Q12 22 11 6" stroke="#f8d59c" stroke-width="1.5"/>
+      <path d="M34 14Q46 15 51 9L55 7Q48 20 34 14Z" fill="#1e1520" stroke="#a67747"/>
+      <path d="M56 5 61 10 56 14 51 10Z" fill="url(#gold)"/>
+    </g>
+    <g id="c">
+      <use xlink:href="#spire"/><use xlink:href="#spire" transform="matrix(0 1 1 0 0 0)"/>
+      <path d="M5 5Q15 5 24 11L29 19 22 25 19 29 11 24Q5 15 5 5Z" fill="#22131b" stroke="url(#gold)" stroke-width="1.7"/>
+      <circle cx="17" cy="17" r="8" stroke="#d19b54" stroke-width="1.6"/>
+      <path d="M17 7Q11 12 17 17 12 11 7 17 12 23 17 17 11 22 17 27 23 22 17 17 22 23 27 17 22 11 17 17 23 12 17 7Z" fill="#ae5241" stroke="#fcc778" stroke-width="1.3"/>
+    </g>
+  </defs>
+  <use xlink:href="#c"/>
+  <use xlink:href="#c" transform="translate(128) scale(-1 1)"/>
+  <use xlink:href="#c" transform="translate(0 128) scale(1 -1)"/>
+  <use xlink:href="#c" transform="translate(128 128) scale(-1)"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="138" viewBox="0 0 120 138" preserveAspectRatio="none" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="gold" x2=".55" y2="1">
+      <stop stop-color="#986033"/><stop offset=".2" stop-color="#ffe2a0"/><stop offset=".38" stop-color="#d89c42"/>
+      <stop offset=".63" stop-color="#ffffc3"/><stop offset=".8" stop-color="#c78737"/><stop offset="1" stop-color="#744025"/>
+    </linearGradient>
+    <linearGradient id="oak" x2="0" y2="1"><stop stop-color="#542911"/><stop offset=".23" stop-color="#dda465"/><stop offset=".48" stop-color="#a05524"/><stop offset="1" stop-color="#37201c"/></linearGradient>
+    <g id="rod">
+      <path d="M3 5H117V12H3Z" fill="url(#gold)" stroke="#643417"/>
+      <rect x="7" y="3" width="106" height="11" rx="3" fill="url(#oak)" stroke="#63391f"/>
+      <path d="M10 2H17V15H10ZM103 2H110V15H103Z" fill="url(#gold)" stroke="#60331b"/>
+      <path d="M48 4H72V13H48Z" fill="#472513" stroke="#ffd394"/>
+      <path d="M54 8.5 60 5 66 8.5 60 12Z" stroke="#ffe6aa"/>
+    </g>
+  </defs>
+  <path d="M7 8H113Q105 67 113 128H7Q15 67 7 8Z" stroke="#201829" stroke-width="5"/><path d="M7 8H113Q105 67 113 128H7Q15 67 7 8Z" stroke="#ffde98" stroke-width="2.4"/>
+  <path d="M7 8H113Q105 67 113 128H7Q15 67 7 8Z" stroke="#ffde98" stroke-width="1" opacity=".8" transform="translate(5 5.5) scale(.917)"/>
+  <use xlink:href="#rod"/>
+  <use xlink:href="#rod" transform="translate(0 138) scale(1 -1)"/>
+</svg>

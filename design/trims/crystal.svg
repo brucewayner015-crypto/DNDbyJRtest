@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" preserveAspectRatio="none" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="glass" x2=".28" y2="1"><stop stop-color="#f4ffff"/><stop offset=".25" stop-color="#70e6f4"/><stop offset=".49" stop-color="#ab81ec"/><stop offset=".72" stop-color="#625cb5"/><stop offset="1" stop-color="#2f3068"/></linearGradient>
+    <g id="c">
+      <path d="M65 6H29L6 29V65H12V35L35 12H65Z" fill="url(#glass)" stroke="#44487c" stroke-width="1.6"/>
+      <path d="M65 9H33L9 33V65" stroke="#cbfcff" stroke-width="1.5"/>
+      <g fill="url(#glass)" stroke="#34346f" stroke-width="1.2">
+        <path d="M11 31 2 12 14 18 10 2 29 13 44 5 36 21 19 25 5 42Z"/>
+        <path d="M19 15 33 1 32 16 22 26 9 23Z"/>
+      </g>
+      <path d="M10 2 21 16 28 14M33 1 24 19 10 23 22 25M18 18 2 12 13 25M13 25 6 41 18 31M44 5 31 16 34 20" fill="#b4f7ff" stroke="#f7fcff" stroke-width=".8"/>
+    </g>
+  </defs>
+  <use xlink:href="#c"/>
+  <use xlink:href="#c" transform="translate(128) scale(-1 1)"/>
+  <use xlink:href="#c" transform="translate(0 128) scale(1 -1)"/>
+  <use xlink:href="#c" transform="translate(128 128) scale(-1)"/>
+</svg>
