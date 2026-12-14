@@ -1,15 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="80" height="88" viewBox="0 0 80 88" fill="none">
   <defs>
-    <linearGradient id="sun" x1="0.35" y1="0" x2="0.6" y2="1">
-      <stop stop-color="#ffe4ac"/><stop offset="1" stop-color="#df9f54"/>
+    <linearGradient id="brass" x1=".15" x2=".88" y2="1">
+      <stop stop-color="#ca8a39"/><stop offset=".18" stop-color="#fff6c4"/><stop offset=".42" stop-color="#e3ad56"/>
+      <stop offset=".63" stop-color="#ffeaab"/><stop offset=".88" stop-color="#bc7e30"/><stop offset="1" stop-color="#ffe391"/>
     </linearGradient>
+    <radialGradient id="glass" cx=".35" cy=".2" r=".85">
+      <stop stop-color="#40859e"/><stop offset=".48" stop-color="#12365a"/><stop offset="1" stop-color="#031124"/>
+    </radialGradient>
   </defs>
-  <g stroke="url(#sun)" stroke-width="1.85" stroke-linejoin="round" fill="#151d2b">
-    <path d="M40 3 76 23.5V64L40 85 4 64V23.5Z"/>
-    <path d="M40 3v15L4 23.5l13 36L40 85l23-25.5 13-36L40 18 17 59.5h46L40 18Zm-23 56.5L4 64m59-4.5L76 64" fill="none"/>
-  </g>
-  <path fill="#f3cb8b" opacity=".14" d="M40 3v15L4 23.5ZM4 23.5l13 36 23-41.5Zm59 36L76 64V23.5ZM17 59.5h46L40 85Z"/>
-  <g fill="#ffdb9a">
+  <path fill="url(#glass)" stroke="url(#brass)" stroke-width="3.4" stroke-linejoin="round" d="M40 3 76.5 23.5V65L40 85 3.5 65V23.5Z"/>
+  <path fill="#fff1ac" opacity=".42" d="M40 4v12L5 24Z"/>
+  <path fill="#328abc" d="m5 24 35-8-24 45Z"/>
+  <path fill="#82ccdf" opacity=".75" d="m5 24 35-8-26 14 2 31Z"/>
+  <path fill="#146388" d="M40 16 75 24 64 61Z"/>
+  <path fill="#4698ad" d="m40 16 35 8-7 4Z"/>
+  <path fill="#0e2448" d="m5 24 11 37-11 4Zm70 0L64 61l11 4Z"/>
+  <path fill="#215b86" d="M16 61h48L40 84Z"/>
+  <path fill="#0c304b" d="m16 61 24 12 24-12-24 23Z"/>
+  <path fill="#65d5e4" opacity=".42" d="M5 65l11-4 24 23Zm70 0L64 61l-4 5Z"/>
+  <path stroke="url(#brass)" stroke-width="1.65" stroke-linejoin="round" d="M40 3v13L3.5 23.5 16 61l24 24 24-24 12.5-37.5L40 16 16 61h48L40 16ZM16 61 3.5 65M64 61l12.5 4"/>
+  <path stroke="#dfc082" stroke-width=".7" opacity=".8" d="m40 23 18 35H22Z"/>
+  <g fill="#fff1bc" transform="translate(-3.15 -2.3) scale(1.08)">
     <path d="m29 54 .25-1.1c1.9-2 7.65-6.55 7.65-10.05 0-1.98-.92-3.13-2.85-3.13-1.7 0-2.98 1.04-3.89 2.45l-.72-.46c1.06-2.15 2.84-3.93 5.66-3.93 3.14 0 4.75 1.84 4.75 4.25 0 3.55-3.9 6.05-8.04 9.55h5.39c1.54 0 2.05-.43 2.68-2.02l.85.18L39.75 54Z"/>
     <path fill-rule="evenodd" d="M47 37.8c4.08 0 5.9 3.64 5.9 8.12 0 4.6-2.14 8.41-6.08 8.41-4.03 0-5.8-3.78-5.8-8.07 0-4.53 2.1-8.46 5.98-8.46Zm0 1.04c-2.29 0-3.04 3.2-3.04 7 0 4.44.84 7.44 3 7.44 2.29 0 2.98-3.17 2.98-7.03 0-4.12-.69-7.41-2.94-7.41Z"/>
   </g>

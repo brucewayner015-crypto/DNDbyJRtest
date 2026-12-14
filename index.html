@@ -4892,9 +4892,10 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
 .roll-toast{pointer-events:none;}
 .roll-toast.show{pointer-events:auto;}
 </style>
-<link rel="stylesheet" href="design/base.css">
-<link rel="stylesheet" href="design/entrance.css">
-<link rel="stylesheet" href="design/sheet.css">
+<script src="design/sky.js"></script>
+<link rel="stylesheet" href="design/base.css?v=2">
+<link rel="stylesheet" href="design/entrance.css?v=2">
+<link rel="stylesheet" href="design/sheet.css?v=2">
 
 <script>
   /* The cloud library ships inside the app (vendor/): no third-party CDN that a VPN or a
@@ -4920,12 +4921,14 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
 </head>
 <body>
 <div id="olGate" lang="ru" tabindex="-1" class="ol-gate" data-pane="login" role="dialog" aria-modal="true" aria-labelledby="olTitle">
+  <div class="ol-sky" data-sky-control></div>
   <div class="ol-scene" aria-hidden="true">
     <i class="ol-spire"></i>
+    <div class="sparks"><i></i><i></i><i></i></div>
   </div>
   <div class="ol-panel">
   <div class="ol-card">
-    <div class="ol-emblem" aria-hidden="true"><i></i><img src="design/die.svg" width="72" height="80" alt=""><i></i></div>
+    <div class="ol-emblem" aria-hidden="true"><i></i><img src="design/die.svg?v=2" width="72" height="80" alt=""><i></i></div>
     <h1 class="ol-title" id="olTitle">Д эм Д онлайн</h1>
     <p class="ol-kicker">Лист персонажа <span>D&amp;D 5e</span></p>
     <div data-olp="login">
@@ -4936,28 +4939,28 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
       <form id="olForm" novalidate autocomplete="on">
         <div class="ol-field">
           <label for="olEmail">Электронная почта</label>
-          <div class="ol-input"><svg class="glyph glyph-letter" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 7.3 5.7q1.2.9 2.4 0L20.5 6"/></svg>
+          <div class="ol-input"><svg class="glyph glyph-letter" width="20" height="20" fill="none" aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 7.3 5.7q1.2.9 2.4 0L20.5 6"/></svg>
             <input id="olEmail" name="email" placeholder="name@example.com" type="email" inputmode="email" autocomplete="username" autocapitalize="off" spellcheck="false" required>
           </div>
         </div>
         <div class="ol-field">
           <label for="olPass">Пароль</label>
-          <div class="ol-input"><svg class="glyph glyph-key" aria-hidden="true" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 14.5v2"/></svg>
+          <div class="ol-input"><svg class="glyph glyph-key" width="20" height="20" fill="none" aria-hidden="true" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 14.5v2"/></svg>
             <input id="olPass" name="password" type="password" placeholder="Введите пароль" autocomplete="current-password" minlength="6" required>
-            <button type="button" id="olEye" class="ol-eye" aria-pressed="false" aria-label="Показать пароль" title="Показать пароль"><svg class="glyph glyph-eye" aria-hidden="true" viewBox="0 0 24 24"><path d="M1.8 12S5 5.5 12 5.5 22.2 12 22.2 12 19 18.5 12 18.5 1.8 12 1.8 12Z"/><circle cx="12" cy="12" r="3"/></svg><svg class="glyph glyph-slash" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3l18 18M10 5.7A11.5 11.5 0 0 1 12 5.5C19 5.5 22.2 12 22.2 12a17 17 0 0 1-3.1 3.9M6 7.2A17 17 0 0 0 1.8 12S5 18.5 12 18.5a11 11 0 0 0 4.6-.99M9.8 9.9a3 3 0 0 0 4.2 4.3"/></svg></button>
+            <button type="button" id="olEye" class="ol-eye" aria-pressed="false" aria-label="Показать пароль" title="Показать пароль"><svg class="glyph glyph-eye" width="20" height="20" fill="none" aria-hidden="true" viewBox="0 0 24 24"><path d="M1.8 12S5 5.5 12 5.5 22.2 12 22.2 12 19 18.5 12 18.5 1.8 12 1.8 12Z"/><circle cx="12" cy="12" r="3"/></svg><svg class="glyph glyph-slash" width="20" height="20" fill="none" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3l18 18M10 5.7A11.5 11.5 0 0 1 12 5.5C19 5.5 22.2 12 22.2 12a17 17 0 0 1-3.1 3.9M6 7.2A17 17 0 0 0 1.8 12S5 18.5 12 18.5a11 11 0 0 0 4.6-.99M9.8 9.9a3 3 0 0 0 4.2 4.3"/></svg></button>
           </div>
           <button type="button" id="olForgot" class="ol-link">Забыли пароль?</button>
         </div>
         <div class="ol-field" id="olPass2Row" hidden>
           <label for="olPass2">Повторите пароль</label>
-          <div class="ol-input"><svg class="glyph glyph-key" aria-hidden="true" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 14.5v2"/></svg>
+          <div class="ol-input"><svg class="glyph glyph-key" width="20" height="20" fill="none" aria-hidden="true" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 14.5v2"/></svg>
             <input id="olPass2" name="password2" type="password" placeholder="Ещё раз введите пароль" autocomplete="new-password" minlength="6">
           </div>
         </div>
         <div id="olMsg" class="ol-msg" role="status" aria-live="polite"></div>
         <button type="submit" id="olSubmit" class="ol-main">Войти</button>
       </form>
-      <p class="ol-note"><svg class="glyph glyph-cloud" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 18.5a5 5 0 1 1-.27-9.99A6.2 6.2 0 0 1 18 10a4.25 4.25 0 0 1 0 8.5Z"/><path d="m9 13.2 2 2 4-4"/></svg><span>Лист сохраняется в облаке и доступен<br>на всех ваших устройствах</span></p>
+      <p class="ol-note"><svg class="glyph glyph-cloud" width="24" height="24" fill="none" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 18.5a5 5 0 1 1-.27-9.99A6.2 6.2 0 0 1 18 10a4.25 4.25 0 0 1 0 8.5Z"/><path d="m9 13.2 2 2 4-4"/></svg><span>Лист сохраняется в облаке</span></p>
     </div>
     <div data-olp="loading" hidden>
       <div class="ol-spin" aria-hidden="true"></div>
@@ -4979,7 +4982,7 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
 
   <header class="spine">
     <div class="spine-top">
-      <img class="sheet-die" src="design/die.svg" width="38" height="42" alt="">
+      <img class="sheet-die" src="design/die.svg?v=2" width="38" height="42" alt="">
       <input class="name-input" id="f_name" aria-label="Имя персонажа" placeholder="Имя персонажа" data-i18n-ph="ph.name" data-field="meta.name">
       <button class="gear-btn" id="btnChatOpen" aria-label="Чат" title="Чат"><svg class="glyph glyph-chat" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 13.5A3.5 3.5 0 0 1 17 17H9.5l-6 4V7A3.5 3.5 0 0 1 7 3.5h10A3.5 3.5 0 0 1 20.5 7zM8 9h8m-8 3.5h5"/></svg><span class="chat-btn-badge" id="chatBadge"></span></button>
       <button class="gear-btn" id="btnMapOpen" aria-label="Карта" title="Карта"><svg class="glyph glyph-map" aria-hidden="true" viewBox="0 0 24 24"><path d="M2.5 5.5 9 3l6 2.5L21.5 3v15.5L15 21l-6-2.5L2.5 21zM9 3v15.5M15 5.5V21"/></svg></button>
@@ -5775,6 +5778,7 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
 
       <div class="settings-pane active" data-pane="theme">
         <p class="modal-text" style="margin-bottom:8px;" data-i18n="settings.themeTitle">Тема оформления</p>
+        <div class="sheet-sky" data-sky-control><span>Звёздный перевал</span></div>
         <div class="theme-grid" id="themeGrid"></div>
 
         <div class="custom-theme-panel" id="customThemePanel">
@@ -6471,6 +6475,7 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
     ABILITIES.forEach(function(a){
       var div = document.createElement('div');
       div.className = 'medallion';
+      div.dataset.ability = a.id;
       div.innerHTML =
         '<div class="m-label">'+t('ability.'+a.id)+'</div>' +
         '<div class="m-mod" id="mmod_'+a.id+'">+0</div>' +
@@ -6573,7 +6578,7 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
     if (!card || !btn) return;
     card.classList.toggle('locked', locked);
     btn.classList.toggle('unlocked', !locked);
-    btn.innerHTML = locked ? '<svg class="glyph glyph-key" aria-hidden="true" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 14.5v2"/></svg>' : '<svg class="glyph glyph-unlock" aria-hidden="true" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0M12 14.5v2"/></svg>';
+    btn.innerHTML = locked ? '<svg class="glyph glyph-key" width="20" height="20" fill="none" aria-hidden="true" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3M12 14.5v2"/></svg>' : '<svg class="glyph glyph-unlock" aria-hidden="true" viewBox="0 0 24 24"><rect x="4.5" y="10" width="15" height="11" rx="2.5"/><path d="M7.5 10V7a4.5 4.5 0 0 1 9 0M12 14.5v2"/></svg>';
     btn.setAttribute('aria-pressed', String(!locked));
     card.querySelectorAll('input[type=checkbox]').forEach(function(cb){ cb.disabled = locked; });
     var hideBtnId = cardId === 'savesCard' ? 'btnHideSaves' : (cardId === 'skillsCard' ? 'btnHideSkills' : null);
@@ -24405,7 +24410,7 @@ html[data-f-cond="1"] .death-cond-grid{grid-template-columns:1fr;gap:14px;}
     if (!host) return;
     var old = olReadOld(), h = '';
     if (old) h += '<button type="button" class="ol-opt" data-olt="old"><span class="ol-opt-ico" aria-hidden="true"><svg class="glyph glyph-phone" aria-hidden="true" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span><span class="ol-opt-main"><b>Перенести «' + hEsc(olTxt(old.meta && old.meta.name) || 'без имени') + '»</b><span>из старого приложения на этом устройстве' + (olCardLine(old) ? ' · ' + hEsc(olCardLine(old)) : '') + '</span></span></button>';
-    h += '<button type="button" class="ol-opt" data-olt="cloud"><span class="ol-opt-ico" aria-hidden="true"><svg class="glyph glyph-cloud" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 18.5a5 5 0 1 1-.27-9.99A6.2 6.2 0 0 1 18 10a4.25 4.25 0 0 1 0 8.5Z"/><path d="m9 13.2 2 2 4-4"/></svg></span><span class="ol-opt-main"><b>Найти свой лист в облаке</b><span>листы группы из старого приложения — выберите свой, мы сделаем копию</span></span></button>';
+    h += '<button type="button" class="ol-opt" data-olt="cloud"><span class="ol-opt-ico" aria-hidden="true"><svg class="glyph glyph-cloud" width="24" height="24" fill="none" aria-hidden="true" viewBox="0 0 24 24"><path d="M6.5 18.5a5 5 0 1 1-.27-9.99A6.2 6.2 0 0 1 18 10a4.25 4.25 0 0 1 0 8.5Z"/><path d="m9 13.2 2 2 4-4"/></svg></span><span class="ol-opt-main"><b>Найти свой лист в облаке</b><span>листы группы из старого приложения — выберите свой, мы сделаем копию</span></span></button>';
     h += '<button type="button" class="ol-opt" data-olt="file"><span class="ol-opt-ico" aria-hidden="true"><svg class="glyph glyph-file" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5ZM14 2v5h5m-10 5h6m-6 4h6"/></svg></span><span class="ol-opt-main"><b>Загрузить из файла</b><span>файл .json — экспорт листа или «Скачать лист» из панели мастера</span></span></button>';
     h += '<button type="button" class="ol-opt" data-olt="new"><span class="ol-opt-ico" aria-hidden="true"><svg class="glyph glyph-spells" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3c-.9 6.8-2.5 8.2-8 9.5 5.5 1.3 7 2.8 8 9.5 1-6.7 2.5-8.2 8-9.5C12.5 11.2 11 9.8 10 3ZM18.5 2v6m-3-3h6M20 17v4m-2-2h4"/></svg></span><span class="ol-opt-main"><b>Новый персонаж</b><span>начать с пустого листа</span></span></button>';
     host.innerHTML = h;

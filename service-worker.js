@@ -5,8 +5,9 @@
    - Pages: network first; if the network is slow or down, the saved copy opens at once.
    - Other files: the saved copy at once, refreshed in the background.
    - Only this app's caches are ever deleted (the old app lives on the same address). */
-const VERSION = 'summit-1.1';
-const PREFIX = 'dndbyjr-online-';
+const VERSION = 'summit-2.0';
+// Each GitHub Pages project has a separate cache even when the host is shared.
+const PREFIX = 'dndbyjr:' + encodeURIComponent(self.registration.scope) + ':';
 const CACHE = PREFIX + VERSION;
 const FONT_CACHE = PREFIX + 'fonts';
 const ASSETS = [
@@ -27,17 +28,19 @@ const ASSETS = [
   "./icons-dm/icon-512.png",
   "./icons-dm/icon-maskable-512.png",
   "./icons-dm/apple-touch-icon.png",
-  "./design/base.css",
-  "./design/die.svg",
-  "./design/entrance.css",
+  "./design/base.css?v=2",
+  "./design/die.svg?v=2",
+  "./design/entrance.css?v=2",
   "./design/fonts/cormorant-garamond-cyrillic.woff2",
   "./design/fonts/cormorant-garamond-latin.woff2",
   "./design/fonts/manrope-cyrillic.woff2",
   "./design/fonts/manrope-latin.woff2",
-  "./design/master.css",
-  "./design/sheet.css",
+  "./design/master.css?v=2",
+  "./design/sheet.css?v=2",
   "./design/stars.svg",
-  "./design/valley.webp"
+  "./design/valley.webp",
+  "./design/moon.webp",
+  "./design/sky.js"
 ];
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 const SCOPE = new URL('./', self.location.href).pathname;

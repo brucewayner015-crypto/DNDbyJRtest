@@ -54,3 +54,59 @@
   *, *::before, *::after {scroll-behavior: auto !important; transition-duration: 0s !important;}
   .page.active, .card, .ol-spin, .ol-scene::before, .tab-btn .ico {animation: none !important;}
 }
+
+/* Two views of the pass, shared by the entrance, sheet and DM. */
+:root {
+  --vista:url(moon.webp);
+  --night:#071220;
+  --sun:#f6ce88;
+  --aura: #1d5778;
+  --sky-accent:#91dbed;
+}
+:root[data-sky=sunset] {
+  --vista:url(valley.webp);
+  --night:#16121f;
+  --sun:#ffd195;
+  --aura:#783d37;
+  --sky-accent:#ffb677;
+}
+.sky-switch {
+  width:82px;
+  height:42px;
+  padding:3px;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:space-around;
+  border:1px solid #f8d59791;
+  border-radius:28px;
+  color:#e7effd;
+  background:#0b182bea;
+  box-shadow:0 2px 13px #03091345,inset 0 0 9px #040a14;
+  cursor:pointer;
+  touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;
+}
+.sky-switch::before {
+  content:"";
+  position:absolute;
+  inset:4px 5px 4px auto;
+  width:32px;
+  border-radius:50%;
+  background:linear-gradient(145deg,#fff2c2,#e7b568);
+  box-shadow:0 0 10px #f7cc8138;
+  transition:transform .28s ease;
+}
+[data-sky=sunset] .sky-switch::before {transform:translateX(-38px);}
+.sky-switch svg {
+  z-index:1;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.7;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+  transition:color .18s ease;
+}
+.sky-switch[aria-pressed=true] svg:last-child,.sky-switch[aria-pressed=false] svg:first-child {color:#0a1d30;}
+.sky-switch:hover {border-color:var(--sun);}
+.sky-switch:focus-visible {outline-color:var(--sun);}
