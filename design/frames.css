@@ -1,0 +1,321 @@
+/* Fixed-size corner engravings. Only the straight sections between them stretch.
+   Frames never clip the controls, their focus rings, or a drop-down list. */
+.ol-card,
+html[data-theme=summit] .app-shell:not([data-style]) .page > .card,
+.wrap :is(.char-card, .d-card) {
+  position:relative;
+  isolation:isolate;
+  --rim:url(frames/midnight.svg);
+  --backing:#0b1b2e;
+  --corner:54px;
+  --rail:7px;
+  --crest:126px;
+  --cap:0px;
+  border-color:transparent;
+  border-radius:0;
+  background:none;
+  box-shadow:none;
+}
+.ol-card::before,
+html[data-theme=summit] .app-shell:not([data-style]) .page > .card::before,
+.wrap :is(.char-card, .d-card)::before {
+  content:"";
+  display:block;
+  position:absolute;
+  pointer-events:none;
+  z-index:-1;
+  inset:calc(var(--cap) - var(--rail)) calc(-1 * var(--rail));
+  bottom:calc(-1 * var(--rail));
+  /* The base colour keeps text legible before SVG decoding finishes. */
+  border:calc(var(--rail) + 1px) solid transparent;
+  border-radius:calc(var(--corner)*.67);
+  background:var(--backing) padding-box;
+  border-image:var(--rim) 60 fill / var(--corner) / 0 stretch;
+  filter:drop-shadow(0 4px 5px #01091b55);
+}
+.ol-card::after,
+html[data-theme=summit] .app-shell:not([data-style]) .page > .card::after,
+.wrap :is(.char-card, .d-card)::after {
+  content:"";
+  position:absolute;
+  z-index:1;
+  pointer-events:none;
+  inset:calc(var(--cap) - var(--crest)*.088) 0 calc(var(--crest)*-.088);
+  background:url(frames/crest.svg) center top/var(--crest) auto no-repeat;
+}
+.ol-card {
+  --cap:calc(var(--die)*.55);
+  --die:clamp(66px,9vh,87px);
+  --corner:76px;
+  --rail:10px;
+  max-width:494px;
+  padding:0 clamp(28px,3vw,44px) 35px;
+}
+.ol-card::after {background-position:center bottom;--crest:175px;}
+[data-sky=sunset] .ol-card, [data-sky=sunset] .wrap :is(.char-card, .d-card) {--rim:url(frames/garnet.svg);--backing:#211825;}
+.ol-emblem {margin-inline:6%;}
+.ol-emblem img {width:var(--die);}
+.ol-emblem i {display:none;}
+.ol-title {font-size:clamp(39px,3.75vw,57px);}
+.ol-kicker {margin-bottom:clamp(15px,3vh,33px);}
+.ol-note {margin-top:clamp(18px,3vh,28px);}
+.ol-panel::before,.ol-panel::after {display:none;}
+.ol-panel {padding-inline:max(40px,4vw);}
+@media (max-height:800px) {
+  .ol-card {padding-bottom:28px;}
+  .ol-title {font-size:43px;}
+  .ol-kicker {margin-bottom:15px;}
+  .ol-panel {padding-top:max(55px,env(safe-area-inset-top));}
+}
+@media (min-width:761px) and (max-width:1040px) {
+  .ol-panel {padding-inline:26px;}
+  .ol-card {padding-inline:22px;--corner:60px;--rail:8px;}
+  .ol-title {font-size:clamp(37px,4.5vw,43px);}
+  .ol-kicker {font-size:11px;}
+}
+@media (max-width:760px), (max-aspect-ratio:4/5) {
+  .ol-panel {padding:0 max(17px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom)) max(17px,env(safe-area-inset-left));}
+  .ol-card {
+    --die:64px;
+    --corner:57px;
+    --rail:8px;
+    padding:0 clamp(18px,5vw,30px) 24px;
+  }
+  .ol-card::after {--crest:128px;}
+  .ol-title {font-size:clamp(35px,10.5vw,52px);}
+  .ol-kicker {margin-bottom:15px;}
+  .ol-note {margin-top:19px;}
+}
+@media (max-width:760px) and (max-height:790px) {
+  .ol-card {--die:54px;padding-bottom:21px;}
+  .ol-note {margin-top:15px;}
+  .ol-kicker {margin-bottom:10px;}
+}
+@media (max-width:365px) {
+  .ol-card {--corner:48px;--rail:6px;padding-inline:15px;}
+  .ol-panel {padding-inline:14px;}
+  .ol-kicker {font-size:10px;}
+  .ol-link {font-size:12px;}
+}
+@media (max-width:760px) and (max-height:660px) {
+  .ol-card {--die:44px;--corner:48px;--rail:6px;padding-bottom:16px;}
+  .ol-kicker {margin-bottom:4px;}
+  .ol-title {font-size:34px;}
+  .ol-note {margin-top:11px;}
+  .ol-scene {height:max(120px,28svh);}
+  .ol-panel {padding-bottom:max(18px,env(safe-area-inset-bottom));}
+}
+html[data-theme=summit] .app-shell:not([data-style]) .page > .card {
+  --rim:url(frames/vellum.svg);
+  --backing:#fbf7eb;
+  padding:24px 22px 22px;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .page > .card.card-collapsed {
+  --corner:32px;--rail:4px;--crest:80px;
+  padding-block:13px;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .page > .card.lockable:not(.locked)::before {
+  filter:drop-shadow(0 0 4px #ffd074);
+}
+.wrap .char-card {--crest:96px;--corner:44px;--rail:6px;}
+.wrap .char-list {gap:24px 23px;}
+.wrap .char-card:focus-visible::before {filter:drop-shadow(0 0 4px #e8bd77);}
+@media (hover:hover) {
+  .wrap .char-card:hover::before {filter:brightness(1.15) drop-shadow(0 0 5px #e6ad6366);}
+}
+.wrap #detailView.show {gap:24px;}
+@media(max-width:930px) {
+  html[data-theme=summit] .app-shell:not([data-style]) .page > .card,
+  .wrap .d-card {--corner:43px;--rail:6px;--crest:104px;padding:19px 17px 17px;}
+}
+@media(max-width:780px) {
+  .wrap .char-card {--corner:36px;--rail:5px;--crest:80px;}
+  .wrap .char-list, .wrap #detailView.show {gap:19px;}
+}
+@media(max-width:679px) {
+  html[data-theme=summit] .app-shell:not([data-style]) .page > .card {margin-bottom:21px;}
+  html[data-theme=summit] .app-shell:not([data-style]) .page {padding:20px 14px 26px;}
+}
+@media(max-width:365px) {
+  html[data-theme=summit] .app-shell:not([data-style]) .page {padding-inline:10px;}
+  html[data-theme=summit] .app-shell:not([data-style]) .page > .card {--corner:36px;--rail:5px;--crest:91px;padding:17px 12px 14px;}
+}
+
+/* The quick stats and the login fields use smaller engraved plates. */
+:root {
+  --clipped-corners:polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px);
+}
+.ol-card .ol-main {
+  border:1px solid transparent;
+  background:linear-gradient(#ffdc8f,#f1bf6e) center / calc(100% - 40px) 65% no-repeat;
+  border-image:url(frames/ribbon.svg) 0 64 fill / 0 60px / 0 stretch;
+  border-radius:0;
+  box-shadow:none;
+  padding-inline:48px;
+  filter:drop-shadow(0 3px 6px #0005);
+}
+.ol-main::before {content:none;}
+@media(hover:hover) {
+  .ol-card .ol-main:hover {filter:brightness(1.09) drop-shadow(0 0 8px #efba6b40);}
+}
+.ol-input::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  border-image:url(frames/inlay.svg) 20 / 19px / 0 stretch;
+  opacity:.77;
+}
+.ol-input:focus-within::after {border-image-source:url(frames/plaque.svg);opacity:1;}
+.ol-input:focus-within {filter:drop-shadow(0 0 3px #fbc86a55);}
+#olForm .ol-input input {
+  border-color:transparent;
+  border-radius:0;
+  clip-path:var(--clipped-corners);
+}
+#olForm .ol-input input:focus {box-shadow:inset 0 0 15px #e6b26017;}
+#olForm .ol-input input:autofill {box-shadow:0 0 0 1000px #212d42 inset;}
+.ol-input > svg {z-index:1;}
+
+/* The shield and its rim are separate from the editable score. */
+html[data-theme=summit] .app-shell:not([data-style]) .medallion {
+  isolation:isolate;
+  background:radial-gradient(ellipse closest-side,#132439 98%,transparent 100%) center/94% 87% no-repeat;
+  border:none;
+  border-radius:0;
+  box-shadow:none;
+  padding:21px 4px 27px;
+  filter:drop-shadow(0 3px 2px #13253a3d);
+}
+html[data-theme=summit] .app-shell:not([data-style]) .medallion::before,
+html[data-theme=summit] .app-shell:not([data-style]) .medallion::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:-1;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .medallion::before {
+  background:radial-gradient(ellipse at 50% 0%,var(--gem,#25486b),#0b1d31 85%);
+  -webkit-mask:url(frames/shield-mask.svg) center / 100% 100%;
+  mask:url(frames/shield-mask.svg) center / 100% 100%;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .medallion::after {
+  background:url(frames/shield.svg) center / 100% 100% no-repeat;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .medallion .m-score-wrap {
+  border-radius:3px;
+  background:#fff2d6;
+  border-color:#e6bc7a;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .medallions {gap:9px 8px;}
+html[data-theme=summit] .app-shell:not([data-style]) .medallion .m-label {
+  padding-inline:3%;
+  overflow-wrap:anywhere;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .quick-item {
+  border-radius:0;
+  border-color:transparent;
+  background:none;
+  isolation:isolate;
+  box-shadow:none;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .quick-item::before,
+html[data-theme=summit] .app-shell:not([data-style]) .quick-item::after {
+  content:"";
+  position:absolute;
+  inset:-1px;
+  pointer-events:none;
+  z-index:-1;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .quick-item::before {
+  background:radial-gradient(ellipse at 50% 0%,#234262,#091828 90%);
+  clip-path:var(--clipped-corners);
+}
+html[data-theme=summit] .app-shell:not([data-style]) .quick-item.hp::before {background:radial-gradient(ellipse at 50% 0%,#662f43,#24182d);}
+html[data-theme=summit] .app-shell:not([data-style]) .quick-item::after {
+  border-image:url(frames/plaque.svg) 20 / 18px / 0 stretch;
+  opacity:.78;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .quick-item:focus-within::after {
+  filter:brightness(1.25) drop-shadow(0 0 3px #ffc251);
+  opacity:1;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .quick-item.hp.low::after {
+  opacity:1;
+  filter:sepia(1) saturate(6) hue-rotate(320deg) drop-shadow(0 0 3px #fa6359);
+}
+html[data-theme=summit] .app-shell:not([data-style]) .quick-item .qhp-bar {left:15%;width:70%;bottom:4px;}
+@media(max-width:680px) {
+  html[data-theme=summit] .app-shell:not([data-style]) .medallion {padding:17px 2px 25px;}
+  html[data-theme=summit] .app-shell:not([data-style]) .medallions {gap:5px 4px;}
+}
+@media(max-height:520px) and (orientation:landscape) {
+  html[data-theme=summit] .app-shell:not([data-style]) .quick-item::after {border-image-width:13px;}
+}
+
+/* Keep the centre open for labels. The wash takes its colour from the scene or player. */
+.ol-card::after, .wrap .char-card::after {
+  z-index:-1;
+  background-image:url(frames/crest.svg),radial-gradient(ellipse closest-side,var(--wash) 0%,transparent 100%);
+}
+.ol-card::after {
+  --wash:color-mix(in srgb,var(--aura) 44%,transparent);
+  background-position:center bottom,center top;
+  background-size:var(--crest) auto,100% 71%;
+}
+.wrap .char-card::after {
+  --wash:color-mix(in srgb,var(--sigil) 33%,transparent);
+  background-position:center top,left center;
+  background-size:var(--crest) auto,46% 94%;
+}
+@media (min-width:680px) {
+  html[data-theme=summit][data-f-wide="1"] .app-shell:not([data-style]) .page.active {column-gap:23px;}
+  html[data-theme=summit] .app-shell:not([data-style]) .page > .card {margin-bottom:22px;}
+}
+@media (max-width:365px) {
+  .ol-card .ol-main {font-size:15px;padding-inline:42px;border-image-width:0 48px;}
+  .ol-card #olSubmit::after {margin-left:7px;}
+}
+@media (max-width:760px) and (min-height:670px) {
+  .ol-card:has([data-olm=register].on) {padding-bottom:17px;}
+  .ol-card:has([data-olm=register].on) .ol-field {margin-bottom:12px;}
+}
+html[data-theme=summit] .modal-card {
+  background:#fbf7eb padding-box;
+  border-color:transparent;
+  border-image:url(frames/vellum.svg) 60 fill / 40px / 4px stretch;
+  border-radius:23px;
+  box-shadow:none;
+}
+html[data-theme=summit] .au-sheet {
+  border-radius:23px 23px 0 0;
+  background:#fbf7eb padding-box;
+  border-image:url(frames/vellum.svg) 60 fill / 36px 36px 0 / 0 0 1px stretch;
+}
+html[data-theme=summit] .au-sheet-handle {padding-top:13px;}
+
+/* Smaller actions use a fine stepped keyline to leave room for the type. */
+html[data-theme=summit] .app-shell:not([data-style]) .page :is(.lvl-btns .au-btn,.add-btn,.tool-btn,.health-tools .au-btn),
+.wrap :is(.btn-small,.btn-back,.btn-big) {
+  border-image:url(frames/plaque.svg) 20 / 10px / 0 stretch;
+  border-radius:1px;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .page :is(.tool-btn,.au-btn.ghost) {
+  background-color:#e6dabc45;
+}
+html[data-theme=summit] .app-shell:not([data-style]) .page .field :is(input,select,textarea,.rich-notes) {
+  border-radius:3px;
+}
+
+/* The frame picker shows the same trim as the sheet. */
+html[data-theme=summit] #styleGrid .theme-card > div:not([data-style]) > .style-preview {
+  border-radius:0;
+  background:transparent;
+  border-image:url(frames/vellum.svg) 60 fill / 22px stretch;
+}
+html[data-theme=summit] #styleGrid .theme-card > div:not([data-style]) > .style-preview::before {display:none;}
+@media(min-width:680px) and (max-width:740px), (min-width:931px) and (max-width:985px) {
+  html[data-theme=summit][data-f-wide="1"] .app-shell:not([data-style]) .medallions {gap:5px;}
+  html[data-theme=summit][data-f-wide="1"] .app-shell:not([data-style]) .medallion .m-label {font-size:calc(9px * var(--ui-font-scale));}
+}

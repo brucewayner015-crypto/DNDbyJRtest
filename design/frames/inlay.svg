@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" preserveAspectRatio="none" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <g id="corner">
+      <path d="M.7 25V13Q11 11 13 .7H25" stroke="#93afc7" stroke-width="1.4"/>
+      <path d="M3.5 21v-5Q14 12 16 3.5h5" stroke="#94b9d7" stroke-width="1" opacity=".5"/>
+      <path d="M1 1 10 2 7 7 2 10Z" fill="#819cb4"/>
+      <path d="M3 3 7 3 3 7Z" fill="#162837"/>
+    </g>
+  </defs>
+  <use xlink:href="#corner"/>
+  <use xlink:href="#corner" transform="translate(48 0) scale(-1 1)"/>
+  <use xlink:href="#corner" transform="translate(0 48) scale(1 -1)"/>
+  <use xlink:href="#corner" transform="translate(48 48) scale(-1)"/>
+</svg>

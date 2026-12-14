@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="138" viewBox="0 0 120 138" preserveAspectRatio="none" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2=".86" y2=".76">
+      <stop stop-color="#97612c"/><stop offset=".18" stop-color="#e7af52"/><stop offset=".32" stop-color="#fff0b5"/>
+      <stop offset=".51" stop-color="#cea054"/><stop offset=".73" stop-color="#ffe6a2"/><stop offset="1" stop-color="#aa6b2c"/>
+    </linearGradient>
+    <linearGradient id="bronze" x2=".36" y2="1">
+      <stop stop-color="#f9d388"/><stop offset=".28" stop-color="#ba843c"/><stop offset=".75" stop-color="#845323"/><stop offset="1" stop-color="#e3ae5e"/>
+    </linearGradient>
+    <linearGradient id="stone" x2=".4" y2="1">
+      <stop stop-color="#d2fffb"/><stop offset=".3" stop-color="#4fe4ed"/><stop offset=".68" stop-color="#126e9f"/><stop offset="1" stop-color="#062a56"/>
+    </linearGradient>
+    <g id="tip">
+      <path d="M18 8Q16 20 3 21C13 30 9 35 10 42Q13 27 18 25T39 14Q19 22 18 8Z" fill="#0a1a2d" stroke="url(#gold)" stroke-width="1.3"/>
+      <path d="M7 22Q14 20 17 14Q18 19 24 19Q18 21 16 23Q13 26 12 30Z" fill="url(#gold)"/>
+      <path d="M8 95Q10 112 26 116M26 116Q19 110 17 103Q17 111 26 116M24 120Q17 119 12 111" stroke="url(#gold)" stroke-width="1.25"/>
+    </g>
+  </defs>
+  <path d="M60 2C42 14 29 8 18 8Q15 20 3 21C9 44 0 75 8 103Q11 116 31 122L47 126Q55 128 60 135Q65 128 73 126L89 122Q109 116 112 103C120 75 111 44 117 21Q105 20 102 8C91 8 78 14 60 2Z" stroke="#09162c" stroke-width="4"/>
+  <path d="M60 2C42 14 29 8 18 8Q15 20 3 21C9 44 0 75 8 103Q11 116 31 122L47 126Q55 128 60 135Q65 128 73 126L89 122Q109 116 112 103C120 75 111 44 117 21Q105 20 102 8C91 8 78 14 60 2Z" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M60 7C42 17 29 13 21 13Q17 23 8 24C14 44 4 75 12 102Q15 113 32 118L48 122Q55 124 60 129Q65 124 72 122L88 118Q105 113 108 102C116 75 106 44 112 24Q103 23 99 13C91 13 78 17 60 7Z" stroke="#edc880" stroke-width=".85" opacity=".8"/>
+  <use xlink:href="#tip"/><use xlink:href="#tip" transform="translate(120) scale(-1 1)"/>
+  <path d="m60 1 7 7-7 7-7-7Z" fill="url(#gold)" stroke="#403221"/>
+  <path d="m60 4 4 4-4 4-4-4Z" fill="url(#stone)"/>
+  <path d="M48 125q8-1 12-5 4 4 12 5-7 3-12 10-5-7-12-10Z" fill="url(#gold)"/>
+  <path d="m60 123 3 3-3 5-3-5Z" fill="#153755"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" preserveAspectRatio="none" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2=".86" y2=".76">
+      <stop stop-color="#97612c"/><stop offset=".18" stop-color="#e7af52"/><stop offset=".32" stop-color="#fff0b5"/>
+      <stop offset=".51" stop-color="#cea054"/><stop offset=".73" stop-color="#ffe6a2"/><stop offset="1" stop-color="#aa6b2c"/>
+    </linearGradient>
+    <linearGradient id="bronze" x2=".36" y2="1">
+      <stop stop-color="#f9d388"/><stop offset=".28" stop-color="#ba843c"/><stop offset=".75" stop-color="#845323"/><stop offset="1" stop-color="#e3ae5e"/>
+    </linearGradient>
+    <linearGradient id="stone" x2=".4" y2="1">
+      <stop stop-color="#d2fffb"/><stop offset=".3" stop-color="#4fe4ed"/><stop offset=".68" stop-color="#126e9f"/><stop offset="1" stop-color="#062a56"/>
+    </linearGradient>
+    <g id="sprig">
+      <path d="M12 34C10 24 22 17 34 12 21 13 14 10 7 5 7 17 10 23 12 34Z" fill="#10223a" stroke="url(#bronze)" stroke-width="1.2"/>
+      <path d="M7 6Q19 9 29 9Q38 9 43 1 42 8 36 11 28 14 24 9M35 11Q25 11 22 18Q27 15 31 17C43 20 48 4 40 4Q36 4 36 7Q37 9 39 7" fill="#0c2035" stroke="url(#gold)" stroke-width="1.45"/>
+      <path d="M30 17C37 21 39 14 36 13C33 11 31 16 34 15M41 7Q50 0 59 7Q49 4 46 9" stroke="url(#gold)" stroke-width="1.1"/>
+      <path d="M16 13Q28 5 35 8Q31 8 30 12Q25 10 16 13ZM43 9Q45 3 52 4Q48 5 47 8Z" fill="url(#gold)"/>
+    </g>
+    <g id="elbow">
+      <path d="M65 8H41C37 15 32 18 22 15L15 22C18 32 15 37 8 41V65" stroke="#573a1a" stroke-width="4"/>
+      <path d="M65 8H41C37 15 32 18 22 15L15 22C18 32 15 37 8 41V65" stroke="#efc888" stroke-width="2"/>
+      <path d="M65 12H45Q40 21 24 20L20 24Q21 40 12 45V65" stroke="#d5a367" opacity=".82" stroke-width="1"/>
+      <path d="M46 12Q40 20 45 19Q49 18 47 16Q51 13 57 12M12 46Q20 40 19 45Q18 49 16 47Q13 51 12 57" fill="#d5a367" opacity=".8"/>
+      <use xlink:href="#sprig"/><use xlink:href="#sprig" transform="matrix(0 1 1 0 0 0)"/>
+      <path d="M1 1 16 6 12 12 6 16Z" fill="url(#gold)" stroke="#7e511d" stroke-width=".8"/>
+      <path d="M4 4 13 9 9 13Z" fill="#754925"/>
+      <path d="M8 8 21 10 26 16 16 26 10 21Z" fill="#0b1d34" stroke="url(#gold)" stroke-width="1.6"/>
+      <path d="M12 12 20 13 22 17 17 22 13 20Z" fill="url(#stone)" stroke="#fbd999" stroke-width="1.25"/>
+      <path d="M13 13 20 14 16 17Z" fill="#fff8ce" opacity=".9"/>
+      <path d="M18 25 23 23 25 18 26 26Z" fill="#d5a367"/>
+    </g>
+  </defs>
+  <path d="M8 64V40Q19 35 15 22L22 15Q35 19 40 8H88Q93 19 106 15L113 22Q109 35 120 40V88Q109 93 113 106L106 113Q93 109 88 120H40Q35 109 22 113L15 106Q19 93 8 88Z" fill="#211825"/>
+  <use xlink:href="#elbow"/>
+  <use xlink:href="#elbow" transform="translate(128 0) scale(-1 1)"/>
+  <use xlink:href="#elbow" transform="translate(0 128) scale(1 -1)"/>
+  <use xlink:href="#elbow" transform="translate(128 128) scale(-1)"/>
+</svg>

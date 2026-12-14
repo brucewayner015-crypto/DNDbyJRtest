@@ -5,7 +5,7 @@
    - Pages: network first; if the network is slow or down, the saved copy opens at once.
    - Other files: the saved copy at once, refreshed in the background.
    - Only this app's caches are ever deleted (the old app lives on the same address). */
-const VERSION = 'summit-2.0';
+const VERSION = 'summit-2.1';
 // Each GitHub Pages project has a separate cache even when the host is shared.
 const PREFIX = 'dndbyjr:' + encodeURIComponent(self.registration.scope) + ':';
 const CACHE = PREFIX + VERSION;
@@ -40,7 +40,17 @@ const ASSETS = [
   "./design/stars.svg",
   "./design/valley.webp",
   "./design/moon.webp",
-  "./design/sky.js"
+  "./design/sky.js",
+  "./design/frames.css",
+  "./design/frames/crest.svg",
+  "./design/frames/garnet.svg",
+  "./design/frames/inlay.svg",
+  "./design/frames/midnight.svg",
+  "./design/frames/plaque.svg",
+  "./design/frames/ribbon.svg",
+  "./design/frames/shield-mask.svg",
+  "./design/frames/shield.svg",
+  "./design/frames/vellum.svg"
 ];
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 const SCOPE = new URL('./', self.location.href).pathname;

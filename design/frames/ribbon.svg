@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="144" height="56" viewBox="0 0 144 56" preserveAspectRatio="none" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2=".86" y2=".76">
+      <stop stop-color="#97612c"/><stop offset=".18" stop-color="#e7af52"/><stop offset=".32" stop-color="#fff0b5"/>
+      <stop offset=".51" stop-color="#cea054"/><stop offset=".73" stop-color="#ffe6a2"/><stop offset="1" stop-color="#aa6b2c"/>
+    </linearGradient>
+    <linearGradient id="bronze" x2=".36" y2="1">
+      <stop stop-color="#f9d388"/><stop offset=".28" stop-color="#ba843c"/><stop offset=".75" stop-color="#845323"/><stop offset="1" stop-color="#e3ae5e"/>
+    </linearGradient>
+    <linearGradient id="stone" x2=".4" y2="1">
+      <stop stop-color="#d2fffb"/><stop offset=".3" stop-color="#4fe4ed"/><stop offset=".68" stop-color="#126e9f"/><stop offset="1" stop-color="#062a56"/>
+    </linearGradient>
+    <linearGradient id="satin" x2="0" y2="1">
+      <stop stop-color="#ffe2a0"/><stop offset=".4" stop-color="#ffd689"/><stop offset="1" stop-color="#df9f4f"/>
+    </linearGradient>
+    <g id="end">
+      <path d="M3 28 21 10 18 3 32 9 25 15 17 28 25 41 32 47 18 53 21 46Z" fill="#815022" stroke="url(#gold)" stroke-width="1.7"/>
+      <path d="M5 28 23 9 34 9 24 15 15 28 24 41 34 47 23 47Z" fill="url(#gold)"/>
+      <path d="m8 28 7-6 6 6-6 6Z" fill="#192b39" stroke="#805127"/>
+      <path d="m11 28 4-4 4 4-4 4Z" fill="url(#stone)"/>
+      <path d="m24 28 11-13h15Q35 17 35 22T24 28Q34 26 35 34T50 41H35Z" fill="#935d29"/>
+      <path d="M33 28Q41 27 42 20Q43 27 54 28Q43 29 42 36Q41 29 33 28Z" fill="#754723"/>
+    </g>
+  </defs>
+  <path d="M2 28 23 8 36 8 42 3H102L108 8H121L142 28 121 48H108L102 53H42L36 48H23Z" fill="#683e1e" stroke="#eac273" stroke-width="2"/>
+  <path d="M9 28 25 10H38L43 5H101L106 10H119L135 28 119 46H106L101 51H43L38 46H25Z" fill="url(#satin)" stroke="#f7d78e" stroke-width="1.2"/>
+  <path d="M20 28 32 13 40 13 45 8H99L104 13H112L124 28 112 43H104L99 48H45L40 43H32Z" stroke="#99602d" stroke-width="1"/>
+  <use xlink:href="#end"/><use xlink:href="#end" transform="translate(144) scale(-1 1)"/>
+</svg>

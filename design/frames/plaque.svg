@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="48" height="48" viewBox="0 0 48 48" preserveAspectRatio="none" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2=".86" y2=".76">
+      <stop stop-color="#97612c"/><stop offset=".18" stop-color="#e7af52"/><stop offset=".32" stop-color="#fff0b5"/>
+      <stop offset=".51" stop-color="#cea054"/><stop offset=".73" stop-color="#ffe6a2"/><stop offset="1" stop-color="#aa6b2c"/>
+    </linearGradient>
+    <linearGradient id="bronze" x2=".36" y2="1">
+      <stop stop-color="#f9d388"/><stop offset=".28" stop-color="#ba843c"/><stop offset=".75" stop-color="#845323"/><stop offset="1" stop-color="#e3ae5e"/>
+    </linearGradient>
+    <linearGradient id="stone" x2=".4" y2="1">
+      <stop stop-color="#d2fffb"/><stop offset=".3" stop-color="#4fe4ed"/><stop offset=".68" stop-color="#126e9f"/><stop offset="1" stop-color="#062a56"/>
+    </linearGradient>
+    <g id="corner">
+      <path d="M1 25V13L13 1H25" stroke="#dabb88" stroke-width="1.5"/>
+      <path d="M4 21v-7L14 4h7" stroke="#ecce98" stroke-width=".8" opacity=".65"/>
+      <path d="m1 12 3-9 8-2-4 7Z" fill="url(#gold)" stroke="#5d381e" stroke-width=".65"/>
+      <path d="M4 8 5 5 9 4Z" fill="#203853"/>
+    </g>
+  </defs>
+  <use xlink:href="#corner"/>
+  <use xlink:href="#corner" transform="translate(48 0) scale(-1 1)"/>
+  <use xlink:href="#corner" transform="translate(0 48) scale(1 -1)"/>
+  <use xlink:href="#corner" transform="translate(48 48) scale(-1)"/>
+</svg>
